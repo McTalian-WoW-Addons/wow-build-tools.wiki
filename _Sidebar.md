@@ -1,5 +1,5 @@
-* [Home](../Home)
-* [CLI Tool](../CLI-Tool)
+* [Home](./Home)
+* [CLI Tool](./CLI-Tool)
   * Windows Workflow _(Coming Soon)_
   * Windows Subsystem for Linux (WSL) Workflow _(Coming Soon)_
 * GitHub Actions _(Coming Soon)_
