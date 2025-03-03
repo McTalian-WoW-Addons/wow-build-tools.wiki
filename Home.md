@@ -7,5 +7,5 @@ It is currently in beta and is being actively developed. If you have any feedbac
 The latest code at the time of writing can be found on the [`beta` branch](https://github.com/Mctalian/wow-build-tools/tree/beta).
 
 ## Table of Contents
-- [Home](Home.md)
-- [CLI Tool](CLI-Tool.md)
+- [Home](../Home)
+- [CLI Tool](../CLI-Tool)
