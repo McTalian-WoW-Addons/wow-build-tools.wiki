@@ -9,3 +9,4 @@ The latest code at the time of writing can be found on the [`beta` branch](https
 ## Table of Contents
 - [Home](./Home)
 - [CLI Tool](./CLI-Tool)
+- [BigWigsMods/packager feature parity](./BigWigs-Packager-Parity)
